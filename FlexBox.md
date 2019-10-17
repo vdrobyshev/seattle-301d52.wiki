@@ -15,3 +15,6 @@
 **align-items: stretch | flex-start | flex-end | center | baseline | first baseline | last baseline | start | end | self-start | self-end + safe | unsafe**---defines the default behavior for how flex items are laid out along the cross axis on the current line
 
 **align-content: flex-start | flex-end | center | space-between | space-around | space-evenly | stretch | start | end | baseline | first baseline | last baseline + safe | unsafe**---aligns a flex container's lines within when there is extra space in the cross-axis
+
+display:flex; 
+flex:1; ratio
